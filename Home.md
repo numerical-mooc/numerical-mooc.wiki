@@ -1,6 +1,6 @@
 # Welcome to the numerical-mooc wiki!
 
-This repository is the core of the [**"Practical Numerical Methods with Python**]](https://github.com/numerical-mooc/numerical-mooc/wiki/Practical-Numerical-Methods-with-Python) course.
+This repository is the core of the [**"Practical Numerical Methods with Python**](https://github.com/numerical-mooc/numerical-mooc/wiki/Practical-Numerical-Methods-with-Python) course.
 
 ## Module 0: Getting Started.
 ### How is this course going to work?
