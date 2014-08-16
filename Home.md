@@ -5,7 +5,7 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 ## Module 0: Getting Started.
 ### How is this course going to work?
 1. [What to expect from the instructors](https://github.com/numerical-mooc/numerical-mooc/wiki/What-to-expect-from-the-instructors)
-2. What is expected of you
+2. [What is expected of you](https://github.com/numerical-mooc/numerical-mooc/wiki/What-is-expected-of-you)
 
 ### Why Python?
 ### Get Python
