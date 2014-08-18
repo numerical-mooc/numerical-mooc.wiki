@@ -6,7 +6,7 @@ The topic of numerical methods is fundamental in graduate science and engineerin
 
 The idea of connecting these courses is a unique initiative. We are collaborating in the preparation of this MOOC, discussing and agreeing on content and organization, and at the same time connecting our student groups as a community. Our goal is to create a high-quality course and a motivating learning experience.
 
-NOTE
+### NOTE
 
 [Prof. David Ketcheson](http://www.davidketcheson.info/) was going to teach AMCS252 Numerical Analysis of Differential Equations, at the King Abdullah University of Science and Technology (KAUST) in Saudi Arabia, and be a part of this MOOC. But we just learned, on Sunday, Aug. 17 (one day before the start of the online course)  that the KAUST course was cancelled due to lack of enrollment.
 
