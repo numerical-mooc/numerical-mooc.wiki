@@ -8,8 +8,5 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 2. [What is expected of you](https://github.com/numerical-mooc/numerical-mooc/wiki/What-is-expected-of-you)
 3. [The idea of connected courses](https://github.com/numerical-mooc/numerical-mooc/wiki/The-idea-of-connected-courses)
 
-### Why Python?
-### Get Python
-### New to Python? Get the basics.
 
 ## Module 1: The phugoid model.
