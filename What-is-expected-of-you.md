@@ -1,5 +1,3 @@
-WHAT IS EXPECTED OF YOU
-
 _We expect you to learn!_ The modern view of learning sees it as the ability to make connections: between ideas, artifacts, people, theories and so on.
 
 You probably know, intuitively, that memorizing things is not the same as learning. It probably bothers you when an exam for a course simply tests your ability to recall facts that were memorized. And you know that when you apply things, you don't rely on memory but on finding things when you need them (mostly by Googling,  yes). If you already know how to program, for example, you probably learned by attempting to _solve problems_ and looking things up as you went along to create a program that does what you wanted to do.
