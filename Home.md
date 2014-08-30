@@ -11,5 +11,5 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 
 ## Module 1: The phugoid model.
 
-1. Phugoid motion
-1. Phugoid oscillation
+1. [Phugoid motion](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/01_phugoid/01_01_Phugoid_Theory.ipynb)
+1. [Phugoid oscillation](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/01_phugoid/01_02_Phugoid_Oscillation.ipynb)
