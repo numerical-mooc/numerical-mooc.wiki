@@ -10,3 +10,6 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 
 
 ## Module 1: The phugoid model.
+
+1. Phugoid motion
+1. Phugoid oscillation
