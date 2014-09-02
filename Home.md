@@ -17,6 +17,7 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 
 ## Module 2 Space and Time
 **Introduction to finite-difference solutions of PDEs**
+
 1. Linear convection in 1D
 1. Nonlinear convection
 1. Diffusion equation in 1D
