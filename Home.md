@@ -13,3 +13,6 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 
 1. [Phugoid motion](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/01_phugoid/01_01_Phugoid_Theory.ipynb)
 1. [Phugoid oscillation](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/01_phugoid/01_02_Phugoid_Oscillation.ipynb)
+1. Full phugoid model
+
+## Space and Time—Introduction to finite-difference solutions of PDEs
