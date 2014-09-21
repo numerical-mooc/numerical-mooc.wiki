@@ -14,11 +14,12 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 1. [Phugoid motion](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/01_phugoid/01_01_Phugoid_Theory.ipynb)
 1. [Phugoid oscillation](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/01_phugoid/01_02_Phugoid_Oscillation.ipynb)
 1. [Full phugoid model](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/01_phugoid/01_03_PhugoidFullModel.ipynb)
+1. [Bonus! Second-order and multi-step methods](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/01_phugoid/01_04_Second_Order_Methods.ipynb)
 
 ## Module 2: Space and Time
 **Introduction to finite-difference solutions of PDEs**
 
-1. Linear convection in 1D
-1. Nonlinear convection
+1. 1D linear and nonlinear convection in 1D
+1. CFL condition
 1. Diffusion equation in 1D
 1. Burgers' equation
