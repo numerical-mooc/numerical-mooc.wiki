@@ -19,7 +19,7 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 ## Module 2: Space and Time
 **Introduction to finite-difference solutions of PDEs**
 
-1. 1D linear and nonlinear convection in 1D
-1. CFL condition
-1. Diffusion equation in 1D
-1. Burgers' equation
+1. [1D linear and nonlinear convection in 1D](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/02_spacetime/02_01_1DConvection.ipynb)
+1. [CFL condition](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/02_spacetime/02_02_CFLCondition.ipynb)
+1. [Diffusion equation in 1D](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/02_spacetime/02_03_1DDiffusion.ipynb)
+1. [Burgers' equation](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/02_spacetime/02_04_1DBurgers.ipynb)
