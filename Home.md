@@ -25,7 +25,7 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 1. [Burgers' equation](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/02_spacetime/02_04_1DBurgers.ipynb)
 
 ## Module 3: Riding the wave
-** Convection problems**
+**Convection problems**
 
 1. [Conservation laws and the traffic-flow problem](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/03_wave/03_01_conservationLaw.ipynb)
 1. [Numerical schemes for hyperbolic PDEs](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/03_wave/03_02_convectionSchemes.ipynb)
