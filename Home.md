@@ -30,4 +30,4 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 1. [Conservation laws and the traffic-flow problem](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/03_wave/03_01_conservationLaw.ipynb)
 1. [Numerical schemes for hyperbolic PDEs](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/03_wave/03_02_convectionSchemes.ipynb)
 1. [A better flux model](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/03_wave/03_03_aBetterModel.ipynb)
-1. Finite volume and MUSCL methods. *Coming soon!*
+1. [Finite volume and MUSCL methods.](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/03_wave/03_04_MUSCL.ipynb)
