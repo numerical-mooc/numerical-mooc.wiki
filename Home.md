@@ -32,3 +32,9 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 1. [A better flux model](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/03_wave/03_03_aBetterModel.ipynb)
 1. [Sod's test problems](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/03_wave/03_05_Sods_Shock_Tube.ipynb)
 1. [Finite volume and MUSCL methods.](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/03_wave/03_04_MUSCL.ipynb)
+
+## Module 4: Spreading out
+**Parabolic PDEs**
+
+1. [Diffusion equation in 1D and boundary conditions](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/01_Heat_Equation_1D_Explicit.ipynb)
+1. [Implicit schemes in 1D](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/02_Heat_Equation_1D_Implicit.ipynb)
