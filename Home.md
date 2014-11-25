@@ -34,7 +34,10 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 1. [Finite volume and MUSCL methods.](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/03_wave/03_04_MUSCL.ipynb)
 
 ## Module 4: Spreading out
-**Parabolic PDEs**
+**Diffusion problems**
 
 1. [Diffusion equation in 1D and boundary conditions](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/01_Heat_Equation_1D_Explicit.ipynb)
-1. [Implicit schemes in 1D](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/02_Heat_Equation_1D_Implicit.ipynb)
+1. [Implicit schemes in 1D and boundary conditions](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/02_Heat_Equation_1D_Implicit.ipynb)
+1. [2D heat (diffusion) equation with explicit scheme](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/03_Heat_Equation_2D_Explicit.ipynb)
+1. [2D heat equation with implicit scheme, and applying boundary conditions](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/04_Heat_Equation_2D_Implicit.ipynb)
+1. [Crank-Nicolson scheme and spatial & time convergence study](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/05_Crank-Nicolson.ipynb)
