@@ -1,4 +1,4 @@
-These pages help you navigate the open content for the course [**"Practical Numerical Methods with Python."**](http://openedx.seas.gwu.edu/courses/GW/MAE6286/2014_fall/about) This is an open, online course on an independent installation of the Open edX software platform for MOOCs, developed collaboratively by **Professor Lorena A. Barba**, at the George Washington University (Washington, DC, USA) and her colleagues:
+These wiki pages help you navigate the open content for the course [**"Practical Numerical Methods with Python."**](http://openedx.seas.gwu.edu/courses/GW/MAE6286/2014_fall/about) This is an open, online course on an independent installation of the Open edX software platform for MOOCs, developed collaboratively by **Professor Lorena A. Barba**, at the George Washington University (Washington, DC, USA) and her colleagues:
 * Carlos Jerez, Pontificia Universidad Católica de Chile
 * Ian Hawke, Southampton University, United Kingdom
 
