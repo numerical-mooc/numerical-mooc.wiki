@@ -1,6 +1,6 @@
 # Welcome to the numerical-mooc wiki!
 
-This repository is the core of the [**"Practical Numerical Methods with Python**](https://github.com/numerical-mooc/numerical-mooc/wiki/Practical-Numerical-Methods-with-Python) course.
+This repository is the core of the [**"Practical Numerical Methods with Python**](https://github.com/numerical-mooc/numerical-mooc/wiki/Practical-Numerical-Methods-with-Python) course. Each course module consists of a set of IPython Notebooks (links below to the rendered notebook on nbviewer), exercised and a coding assignment. To access the practice problems and assignment, you need to register in the [GW Online](http://openedx.seas.gwu.edu/) course platform.
 
 ## Module 0: Getting Started.
 **How is this course going to work?**
