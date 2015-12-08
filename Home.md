@@ -43,3 +43,12 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 1. [2D heat equation with implicit scheme, and applying boundary conditions](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/04_04_Heat_Equation_2D_Implicit.ipynb)
 1. [Crank-Nicolson scheme and spatial & time convergence study](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/04_05_Crank-Nicolson.ipynb)
 1. [Assignment: Reaction-diffusion with the Gray-Scott model in 2D](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/04_spreadout/04_06_Reaction_Diffusion.ipynb)
+
+## Module 5: Relax and hold steady
+**Elliptic problems**
+
+1. [2D Laplace equation with Jacobi iterations](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/05_relax/05_01_2D.Laplace.Equation.ipynb)
+1. [2D Poisson equation with Jacobi, and algebraic convergence](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/05_relax/05_02_2D.Poisson.Equation.ipynb)
+1. [Gauss-Seidel, successive over-relaxation (SOR) and tuned SOR, introducing Numba](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/05_relax/05_03_Iterate.This.ipynb)
+1. [The conjugate gradient method](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/05_relax/05_04_Conjugate.Gradient.ipynb)
+1. [Assignment: Stokes flow in vorticity-streamfunction formulation](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/05_relax/05_05_Stokes.Flow.ipynb)
