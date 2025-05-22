@@ -1,6 +1,32 @@
-# Welcome to the numerical-mooc wiki!
+# Welcome to NumericalMOOC!
 
-This repository is the core of the [**"Practical Numerical Methods with Python**](https://github.com/numerical-mooc/numerical-mooc/wiki/Practical-Numerical-Methods-with-Python) course. Each course module consists of a set of IPython Notebooks (links below to the rendered notebook on nbviewer), practice exercises and a coding assignment. To access the practice problems and assignment, you need to register in the [GW Online](http://openedx.seas.gwu.edu/) course platform.
+This repository is the core of the [**"Practical Numerical Methods with Python**](https://github.com/numerical-mooc/numerical-mooc/wiki/Practical-Numerical-Methods-with-Python) course. Each course module consists of a set of IPython Notebooks (links below to the rendered notebook on nbviewer), practice exercises and a coding assignment. 
+
+## What is this course about?
+
+In this course we aim to help you build a foundation for **scientific computing**.
+
+We use computers every day: to communicate and connect with each other, to entertain ourselves, to check our bank account and for online shopping. But _scientific computing is a special way of using computers_, one that gives you lots of power to be creative and inventive. We love it—it’s challenging but fun.
+
+Scientific computing is essential in any profession of science and technology; it’s a key tool. More than a tool, it is a way of thinking, and the _language of computing_ is as necessary for your success as the language of mathematics.
+
+## What do we mean by "numerical methods"?
+
+Numerical Methods are the ways in which we make problems _computable_ by a machine that operates with numbers (a computer). Much of our scientific knowledge—especially in the physical sciences—is expressed in the language of mathematics. 
+
+Mathematics is really the way into nature’s heart. But mathematics is more about _ideas_ and _symbols_ than it is about numbers. In our minds, we can manipulate ideas and symbols, but in a computer, we just need numbers.
+
+Numerical methods are the translators between the ideal world of mathematics and the numbers world of computers.
+
+## What do we mean by "practical"?
+
+Often, a numerical methods course will cover the various discretization schemes, like a recipe book, and talk about the analysis of methods (consistency, stability, convergence) via "chalk-and-talk" lectures. Sometimes there are homework problems that ask you to apply more analysis, and perhaps a final project where you finally get to program numerical solutions. And guess what, by that time, most of the semester is over and you're thrown in the deep end.
+
+We call this course "Practical Numerical Methods with Python" because we'll get you coding numerical solutions right away, and we aim for you to develop _numerical literacy_. This doesn't mean we ignore the theory, but we discuss the theory when and as you experience the behavior of different solutions, and see the relevance.
+
+In the on-campus courses, we use a "blended learning" model, and emphasize programming practice during class meetings.
+
+When you finish this course, we want you to be confident that you can continue teaching yourself numerical methods, as and when you need to, and apply them to solve problems.
 
 ## Module 0: Getting Started.
 **How is this course going to work?**
@@ -52,3 +78,4 @@ This repository is the core of the [**"Practical Numerical Methods with Python**
 1. [Gauss-Seidel, successive over-relaxation (SOR) and tuned SOR, introducing Numba](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/05_relax/05_03_Iterate.This.ipynb)
 1. [The conjugate gradient method](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/05_relax/05_04_Conjugate.Gradient.ipynb)
 1. [Assignment: Stokes flow in vorticity-streamfunction formulation](http://nbviewer.ipython.org/github/numerical-mooc/numerical-mooc/blob/master/lessons/05_relax/05_05_Stokes.Flow.ipynb)
+
