@@ -1,8 +1,8 @@
 <img width="1313" alt="Screenshot 2025-05-22 at 10 35 04 AM" src="https://github.com/user-attachments/assets/7d65c1bb-2849-4f16-9004-532863f381f9" />
 
-"Practical Numerical Methods with Python" was an open online course, offered in a self-hosted instance of the Open edX platform. After more than ten years, the platform is being taken offline in 2025.
+_"Practical Numerical Methods with Python"_ (a.k.a., [#numericalmooc](https://x.com/hashtag/numericalmooc?src=hash)) was an open online course, launched in August 2014 and offered in a self-hosted instance of the Open edX platform. In the first three years, it gathered **8,280** enrolled learners and we had several hundred of posts on the Discussion Forum. We also awarded hundreds of open digital badges to our online followers who completed the course-module assessments.
 
-Here, we reproduce the contents of the About page of the online course.
+In 2017, we reinstalled the Open edX software and reset the course, which remained open for years thereafter. The platform was finally taken offline in 2025. Here, we reproduce the contents of the About page of the online course.
 
 ***
 
