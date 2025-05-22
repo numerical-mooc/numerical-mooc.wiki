@@ -48,6 +48,7 @@ This is a refreshed instance of the course, as the GW SEAS Open edX has been re-
   - Introduction to finite-difference solution of PDEs
   - Module 2 graded assessment
   - Dig deeper: Analysis of numerical schemes
+    - https://youtu.be/1_T__XZtcfo
 
 * Module 3: Riding the Wave
   - Riding the wave: Convection problems
