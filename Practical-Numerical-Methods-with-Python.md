@@ -41,7 +41,8 @@ This is a refreshed instance of the course, as the GW SEAS Open edX has been re-
 * Module 1: The Phugoid Mode
   - Introduction. Phugoid theory
   - Module 1 graded assessment
-  - Dig deeper: Euler's method and beyond
+  - Dig deeper: Euler's method and beyond 
+     - https://youtu.be/6i6qhqDCViA
 
 * Module 2: Space and Tim
   - Introduction to finite-difference solution of PDEs
